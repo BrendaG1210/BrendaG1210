@@ -1,4 +1,4 @@
-<img src="https://github.com/sourabmaity/sourabmaity/blob/main/header_.png" >
+<img src="https://github.com/BrendaG1210/BrendaG1210/blob/main/banner2.jpg" >
 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=5000&color=851c73&center=true&vCenter=true&width=1000&lines=Hi%2C+I'm+Brenda+Domínguez" alt="Typing SVG" /></a>
